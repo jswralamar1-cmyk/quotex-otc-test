@@ -1,0 +1,24 @@
+2026-02-15 18:02:14.795 | WARNING  | api_quotex.config:_load_config:105 - config.json not found, using default configuration
+2026-02-15 18:02:14.795 | WARNING  | api_quotex.config:_load_session:141 - session.json not found, using default session data
+2026-02-15 18:02:14.795 | INFO     | api_quotex.config:__init__:78 - Config instance initialized successfully
+2026-02-15 18:02:35.977 | WARNING  | api_quotex.config:_load_config:105 - config.json not found, using default configuration
+2026-02-15 18:02:35.977 | WARNING  | api_quotex.config:_load_session:141 - session.json not found, using default session data
+2026-02-15 18:02:35.977 | INFO     | api_quotex.config:__init__:78 - Config instance initialized successfully
+2026-02-15 18:02:36.434 | INFO     | __main__:test_quotex:21 - ============================================================
+2026-02-15 18:02:36.434 | INFO     | __main__:test_quotex:22 - 🚀 Quotex OTC Data Fetcher - Test
+2026-02-15 18:02:36.434 | INFO     | __main__:test_quotex:23 - ============================================================
+2026-02-15 18:02:36.434 | INFO     | __main__:test_quotex:32 - 🔐 جاري تسجيل الدخول...
+2026-02-15 18:02:36.435 | ERROR    | __main__:test_quotex:74 - ❌ خطأ: AsyncQuotexClient.__init__() got an unexpected keyword argument 'email'
+2026-02-15 18:02:36.435 | ERROR    | __main__:test_quotex:76 - Traceback (most recent call last):
+  File "/tmp/quotex-otc-test/main_simple.py", line 34, in test_quotex
+    async with AsyncQuotexClient(email=email, password=password) as client:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: AsyncQuotexClient.__init__() got an unexpected keyword argument 'email'
+
+2026-02-15 18:02:36.435 | ERROR    | __main__:main:87 - 
+❌ الاختبار فشل! راجع الأخطاء أعلاه
+2026-02-15 18:02:36.435 | INFO     | __main__:main:88 - ⏳ سنحاول مرة أخرى بعد دقيقة...
+2026-02-15 18:02:36.435 | INFO     | __main__:main:91 - 
+♻️ البوت سيعيد الاختبار كل 5 دقائق...
+2026-02-15 18:02:36.435 | INFO     | __main__:main:92 - (للحفاظ على الخدمة نشطة)
+

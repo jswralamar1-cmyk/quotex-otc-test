@@ -1,5 +1,5 @@
-# استخدام صورة Playwright الرسمية (تحتوي على كل شيء جاهز)
-FROM mcr.microsoft.com/playwright/python:v1.41.0-jammy
+# استخدام Python 3.11 الرسمي
+FROM python:3.11-slim
 
 # تعيين مجلد العمل
 WORKDIR /app
@@ -7,12 +7,11 @@ WORKDIR /app
 # نسخ ملفات المشروع
 COPY requirements.txt .
 
-# تثبيت المكتبات Python
+# تثبيت المكتبات
 RUN pip install --no-cache-dir -r requirements.txt
 
 # نسخ الكود
-COPY main.py .
-COPY main_continuous.py .
+COPY main_with_proxy.py .
 
-# تشغيل البرنامج (النسخة المستمرة)
-CMD ["python", "main_continuous.py"]
+# تشغيل البرنامج
+CMD ["python", "-u", "main_with_proxy.py"]
