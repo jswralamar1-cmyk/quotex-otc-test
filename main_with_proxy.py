@@ -256,14 +256,14 @@ def main():
         logger.info("⏳ سنحاول مرة أخرى بعد دقيقة...")
     
     # الاستمرار في العمل
-    logger.info("\n♻️ البوت سيعيد الاختبار كل 5 دقائق...")
-    logger.info("(للحفاظ على الخدمة نشطة على Render)\n")
+    logger.info("\n♻️ البوت سيعيد الاختبار كل 1 دقيقة...")
+    logger.info("(للحصول على بيانات حية ومستمرة)\n")
     
     cycle = 1
     
     while True:
         try:
-            time.sleep(300)  # 5 دقائق
+            time.sleep(60)  # 1 دقيقة
             
             cycle += 1
             logger.info("\n" + "="*60)
